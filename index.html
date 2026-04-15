@@ -1,0 +1,363 @@
+<html>
+<style>
+html {
+  background: linear-gradient(135deg, #2c2c2c, #1a2a3a);;
+}
+  .banner {
+    justify-self: center;
+    border-radius: 200px;
+    height: 250px;
+    width: 250px;
+    background: url("pp.png") center/cover no-repeat;;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  
+  list-btn {
+    justify-content: center;
+  }
+  
+  button {
+    height: 100px;
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border: none;
+  border-radius: 100px;
+  background: white;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.tes {
+  margin: 25px 0;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  padding: 12px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 90%;
+  margin: 10px auto;
+  position: relative;
+  animation: masuk 0.8s ease forwards;
+}
+
+@keyframes masuk {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) rotate(-2deg);
+  }
+  40% {
+    transform: translateY(-5px) rotate(3deg);
+  }
+  60% {
+    transform: translateY(-5px) rotate(-2deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) rotate(-2deg);
+  }
+}
+
+.tes .jmpl {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px; /* kalau mau kotak rounded */
+  background: url("pp.png") center/cover no-repeat;
+  flex-shrink: 0;
+}
+
+.biodata {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.nama img{
+  width: 14px;
+  height: 12px;
+  justify-content: flex;
+}
+
+.nama h1{
+  color: black;
+  font-weight: bold;
+  font-size: 15px;
+  margin: 0;
+}
+
+.desc {
+  font-size: 12px;
+  color: #666;
+}
+.tes .badge {
+  position: absolute;
+  top: -8px;
+  left: -7px;
+  background: black;
+  color: white;
+  font-size: 10px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+/* container list */
+.list-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px;
+  position: relative;
+}
+
+/* button jadi card */
+.list-btn button {
+  position: relative; /* penting */
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+
+  text-align: left;
+  cursor: pointer;
+}
+
+/* PP kiri */
+.pp1 {
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  background: url("wa.jpg") center/cover no-repeat;
+  flex-shrink: 0;
+}
+
+.pp2 {
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  background: url("wa.jpg") center/cover no-repeat;
+  flex-shrink: 0;
+}
+
+.pp3 {
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  background: url("ig.jpg") center/cover no-repeat;
+  flex-shrink: 0;
+}
+
+.pp4 {
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  background: url("tt.jpg") center/cover no-repeat;
+  flex-shrink: 0;
+}
+
+.pp5 {
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  background: url("tle.jpg") center/cover no-repeat;
+  flex-shrink: 0;
+}
+
+/* teks */
+.t1 {
+  transform: translateX(210px);
+  position: absolute;
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.t1 h1 {
+  color: black;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.menu h1 {
+  color: #fff;
+  font-family: monospace;
+  overflow: hidden; /* Biar teks yang belum diketik tidak kelihatan */
+  border-right: .15em solid #00d2ff; /* Kursor ketikan */
+  white-space: nowrap; /* Biar teks nggak turun ke bawah */
+  margin: 0 auto;
+  letter-spacing: .15em;
+  animation: 
+    typing 3.5s steps(30, end),
+    blink-caret .5s step-end infinite;
+}
+
+/* Animasi Ketik */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+/* Animasi Kursor Kedap-kedip */
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: white }
+}
+
+/* hover biar hidup */
+.list-btn button:hover {
+  transform: scale(1.03);
+  transition: 0.2s;
+}
+
+.list-btn button:active {
+  transform: scale(0.98) rotate(-3deg);
+}
+
+.btn1 .badge {
+  position: absolute;
+  top: -8px;
+  left: 500px;
+  background: green;
+  color: white;
+  font-size: 10px;
+  padding: 4px 9px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.btn2 .badge {
+  position: absolute;
+  top: -8px;
+  left: 500px;
+  background: green;
+  color: white;
+  font-size: 10px;
+  padding: 4px 9px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.btn3 .badge {
+  position: absolute;
+  top: -8px;
+  left: 500px;
+  background: green;
+  color: white;
+  font-size: 10px;
+  padding: 4px 9px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.btn4 .badge {
+  position: absolute;
+  top: -8px;
+  left: 500px;
+  background: green;
+  color: white;
+  font-size: 10px;
+  padding: 4px 9px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.btn5 .badge {
+  position: absolute;
+  top: -8px;
+  left: 500px;
+  background: green;
+  color: white;
+  font-size: 10px;
+  padding: 4px 9px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.t1 img{
+  width: 15px;
+  height: 15px;
+  justify-content: flex;
+}
+
+
+</style>
+<body>
+<div class="banner"></div>
+
+<div class="menu"><h1> >_ hello everyone</h1></div>
+ 
+
+<div class="tes">
+    <div class="badge">- ⏤͟͟͞͞Xv7 ||  zall</div>
+  <div class="jmpl"></div>
+  <div class="biodata">
+    <div class="nama"><h1>- ⏤͟͟͞͞Xv7 ||  zall
+    <img src="vf.png" class="img-inline"> </h1></div>
+    <div class="desc">- ⏤͟͟͞͞Xv7 ||  zall</div>
+  </div>
+  </div>
+  
+  <div class="list-btn">
+
+  <div class="btn1">
+    <button onclick="window.location.href='https://wa.me/6285647716306'">
+      <div class="badge">Verified✓</div>
+      <div class="pp1"></div>
+      <div class="t1"><h1>whatsapp     <img src="vf.png" class="img-inline"></h1></div>
+    </button>
+  </div>
+
+  <div class="btn2">
+    <button onclick="window.location.href='https://whatsapp.com/channel/0029VbClPhx2Jl8Ml7UquR10'">
+            <div class="badge">Verified✓</div>
+      <div class="pp2"></div>
+      <div class="t1"><h1>saluran wa #1     <img src="vf.png" class="img-inline"></h1></div>
+    </button>
+  </div>
+
+  <div class="btn3">
+    <button onclick="window.location.href='https://www.instagram.com/4beei._?igsh=MThraHZybHI0ZnJ3OQ=='">
+            <div class="badge">Verified✓</div>
+      <div class="pp3"></div>
+      <div class="t1"><h1>instagram     <img src="vf.png" class="img-inline"></h1></div>
+    </button>
+  </div>
+
+  <div class="btn4">
+    <button onclick="window.location.href='https://www.tiktok.com/@wtf.rzln?_r=1&_t=ZS-95Yim1pcr9m'">
+            <div class="badge">Verified✓</div>
+      <div class="pp4"></div>
+      <div class="t1"><h1>tiktok<img src="vf.png" class="img-inline"></h1></div>
+    </button>
+  </div>
+  
+  <div class="btn5">
+    <button onclick="window.location.href='https://t.me/falzxxx'">
+            <div class="badge">Verified✓</div>
+      <div class="pp5"></div>
+      <div class="t1"><h1>telegram <img src="vf.png" class="img-inline"></h1></div>
+    </button>
+  </div>
+
+
+</div>
+
+</body>
+</html>
